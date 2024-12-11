@@ -1,0 +1,10 @@
+# Virtual environment
+venv/
+
+# Python bytecode
+*.pyc
+*.pyo
+__pycache__/
+
+# IDE settings (e.g., VSCode)
+.vscode/
